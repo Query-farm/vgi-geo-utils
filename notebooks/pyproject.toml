@@ -1,0 +1,17 @@
+[project]
+name = "vgi-geo-utils-notebooks"
+version = "0.1.0"
+description = "Worked examples for the vgi-geo-utils worker (kept apart from the worker's own dependencies)"
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "haybarn==2.0.1rc3",
+    "ipykernel>=6.30,<8",
+    "matplotlib>=3.10,<4",
+    "nbclient>=0.10,<0.11",
+    "nbformat>=5.10,<6",
+    "numpy>=2.1",
+    "shapely>=2.1",
+]
+
+[tool.uv]
+package = false

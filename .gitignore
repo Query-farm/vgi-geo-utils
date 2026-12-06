@@ -1,0 +1,18 @@
+.venv/
+.tools/
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.DS_Store
+
+# Demo media lives outside the repo (~/Development/vgi-geo-utils-media); never commit it.
+*.mp4
+*.gif
+demo_*.html
+demo_*.ipynb
+duckdb_unittest_tempdir/
