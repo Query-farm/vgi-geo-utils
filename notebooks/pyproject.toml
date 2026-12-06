@@ -1,6 +1,6 @@
 [project]
 name = "vgi-geo-utils-notebooks"
-version = "0.1.0"
+version = "0.1.1"
 description = "Worked examples for the vgi-geo-utils worker (kept apart from the worker's own dependencies)"
 requires-python = ">=3.14,<3.15"
 dependencies = [

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 (2026-12-06)
+
+- Dependency updates:
+  - Bump the actions group with 4 updates (#1)
+  - Bump the python group with 2 updates (#2)
+
 ## 0.1.0 (2026-12-06)
 
 First release, ported from the June 2026 prototype onto the VGI starter template (v1.4.1).

@@ -1,6 +1,6 @@
 [project]
 name = "vgi-geo-utils-worker"
-version = "0.1.0"
+version = "0.1.1"
 description = "Polyline simplification for DuckDB GEOMETRY (Visvalingam-Whyatt, Reumann-Witkam, Opheim, Lang, Zhao-Saalfeld) as a VGI worker."
 readme = "README.md"
 license = "0BSD"
